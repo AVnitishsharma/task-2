@@ -1,0 +1,49 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+html, body{
+  height: 100%;
+  width: 100%;
+}
+#main{
+  height: 100%;
+  width: 100%;
+  background-image: url("https://img.freepik.com/premium-photo/radiant-sunset-casting-golden-glow-landscape_1244150-5043.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat
+}
+#main .glow{
+  margin-top: -10%;
+  margin-left: 34%;
+  font-size: 115px;
+  color: rgb(255, 204, 0);
+}
+.o{
+  color: rgb(255, 204, 0,0.35);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 100;
+}
+.set{
+  margin-top: -10%;
+  margin-bottom: 3%;
+  margin-left: 47%;
+  font-size: 100px;
+  color: rgb(211, 0, 0);
+}
+.sun{
+  margin-top: -6%;
+  margin-left: 30%;
+  margin-bottom: -8%;
+  font-size: 100px;
+  color: rgb(255, 132, 0);
+}
+.the{
+  padding-top: 9%;
+  margin-left: 36%;
+  font-size: 80px;
+  color: rgb(255, 94, 0);
+}
